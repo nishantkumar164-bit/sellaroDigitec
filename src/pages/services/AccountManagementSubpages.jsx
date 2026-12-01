@@ -636,7 +636,7 @@ export const EbayAccount = ({ onOpenForm }) => (
   <SEO
   title="eBay Account Management Services | Sellaro Digitec"
   description="Grow your eBay business with Sellaro Digitec. Get seller account management, product listing optimization, catalogue management and marketplace support."
-  canonical="/services/ebay-account-management"
+  canonical="/services/ebay"
 />
   <ServicePageTemplate
     onOpenForm={onOpenForm}
@@ -791,7 +791,7 @@ export const EtsyAccount = ({ onOpenForm }) => (
   <SEO
   title="Etsy Account Management Services | Sellaro Digitec"
   description="Grow your Etsy shop with Sellaro Digitec. Get expert seller account management, product listing optimization, shop setup and catalogue management support."
-  canonical="/services/etsy-account-management"
+  canonical="/services/etsy"
 />
   <ServicePageTemplate
     onOpenForm={onOpenForm}
@@ -946,7 +946,7 @@ export const WalmartAccount = ({ onOpenForm }) => (
   <SEO
   title="Walmart Account Management Services | Sellaro Digitec"
   description="Grow your Walmart Marketplace business with Sellaro Digitec. Get seller account management, product listing optimization, catalogue management and marketplace support."
-  canonical="/services/walmart-account-management"
+  canonical="/services/walmart"
 />
   <ServicePageTemplate
     onOpenForm={onOpenForm}
