@@ -5,6 +5,13 @@ const Testimonials = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const testimonials = [
+
+    {
+      name: "Ram Joy Sarkar",
+      company: "RJS Gems jewellery",
+      feedback: "I was paying $39.99 monthly on Amazon Global. Sellaro Digitec Solutions suggested enrolling in Amazon Handmade since my products were handmade.With their guidance, I successfully enrolled, and now my monthly $39.99 subscription fee is no longer being charged! Thank you, Sellaro Digitec Solutions Team, for your excellent support and valuable guidance. I highly recommend their services to all Amazon sellers! Thank You, Sellaro Digitec Solutions!",
+      rating: 5
+    },
     {
       name: "Jignesh Aggarwaal",
       company: "Shop Sasta Mart",
