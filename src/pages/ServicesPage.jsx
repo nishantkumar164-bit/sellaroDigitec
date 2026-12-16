@@ -18,7 +18,7 @@ import {
 
 import ContactCTA from '../components/sections/ContactCTA';
 
-import SEO from "../common/SEO";
+import SEO from "../components/common/SEO";
 
 const serviceCategories = [
   {
